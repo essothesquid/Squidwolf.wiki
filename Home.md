@@ -6,6 +6,8 @@ Squidwolf follows the titular cross between a wolf and a squid as she ventures t
 # Characters
 ## Squidwolf
 The main character and who the player will control, Squidwolf can walk, run, jump, and attack with her claws and tentacles. It seems she got more luck with land mobility than her brother, Wolfsquid.
+![Screenshot_20230115_114757](https://user-images.githubusercontent.com/123274982/224514504-1797fb5a-5d4b-4620-8a20-37720eee7daf.png)
+
 
 Movements:
 * Idle
