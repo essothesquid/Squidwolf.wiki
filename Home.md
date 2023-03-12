@@ -45,6 +45,9 @@ Can be defeated by:
 * Jumping on
 * Attacking with claws
 
+Extra
+* It is slower than Squidwolf
+
 ## Lobstare
 The Crabbits' bigger and stronger cousin. The Lobstare is medium-sized and deals a fair bit of damage, more than the Crabbit does. It is slow and heavy but still strong.
 
@@ -64,6 +67,9 @@ Amount of hits they take to defeat:
 Can be defeated by:
 * Jumping on
 * Attacking with claws
+
+Extra
+* It is slower than 
 
 ## Catfish
 The Catfish is the quickest, largest, and strongest of the 3 enemies that Squidwolf will encounter in this game. It mimics the movements and speed of Squidwolf and can be tricky to defeat.
