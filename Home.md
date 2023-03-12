@@ -6,6 +6,7 @@ Squidwolf follows the titular cross between a wolf and a squid as she ventures t
 # Characters
 ## Squidwolf
 The main character and who the player will control, Squidwolf can walk, run, jump, and attack with her claws and tentacles. It seems she got more luck with land mobility than her brother, Wolfsquid.
+
 ![squidwolf3](https://user-images.githubusercontent.com/123274982/224520294-8188b750-7758-40f6-9e6c-14cfad6e3897.png)
 
 Movements:
@@ -26,6 +27,7 @@ Attacking:
 # Enemies
 ## Crabbit
 A cross between a crab and a rabbit, the Crabbit is the smallest enemy that Squidwolf will encounter. Despite their size, though, they do pack a bit of a punch and can deal a small amount of damage to the player. They can be defeated with one hit.
+
 ![crabbit color](https://user-images.githubusercontent.com/123274982/224520304-7f443a69-4f4a-42b5-925f-bfb0db84c98a.png)
 
 Movements:
@@ -45,6 +47,7 @@ Can be defeated by:
 
 ## Lobstare
 The Crabbits' bigger and stronger cousin. The Lobstare is medium-sized and deals a fair bit of damage, more than the Crabbit does. It is slow and heavy but still strong.
+
 ![lobstare](https://user-images.githubusercontent.com/123274982/224520317-b26be78c-a363-4a4b-a120-99e58607248a.png)
 
 Movements:
