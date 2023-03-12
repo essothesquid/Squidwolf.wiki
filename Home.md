@@ -69,7 +69,7 @@ Can be defeated by:
 * Attacking with claws
 
 Extra
-* It is slower than 
+* It is slower than the Crabbit
 
 ## Catfish
 The Catfish is the quickest, largest, and strongest of the 3 enemies that Squidwolf will encounter in this game. It mimics the movements and speed of Squidwolf and can be tricky to defeat.
@@ -88,6 +88,9 @@ Amount of hits they take to defeat:
 
 Can be defeated by:
 * Attacking with claws
+
+Extra:
+* It is the same speed as Squidwolf
 
 ## Wolfsquid
 Wolfsquid is Squidwolfs' long-lost brother who aims to destroy the land that Squidwolf and many other creatures call home. His reason? Jealousy. Squidwolf was born with four legs perfect for running, but Wolfsquid was dealt a worse hand and is barely able to move on land, unlike all of the other creatures in this world who have no problem living on both land and water. From years of having to stay underwater with nothing to do but eat, Wolfsquid has grown massive in size, and, with the help of the animals he recruited along the way, intends to cover the land in water so that everyone else will be forced to swim.
