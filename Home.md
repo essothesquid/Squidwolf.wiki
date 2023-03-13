@@ -22,7 +22,7 @@ Amount of health:
 * Ten
 
 Attack power:
-* 1
+* One
 
 Attacking:
 * There is a cooldown period between attacks of about 2 seconds so that the player cannot spam attacks.
