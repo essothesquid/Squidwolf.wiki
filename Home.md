@@ -77,6 +77,8 @@ Extra
 ## Catfish
 The Catfish is the quickest, largest, and strongest of the 3 enemies that Squidwolf will encounter in this game. It mimics the movements and speed of Squidwolf and can be tricky to defeat.
 
+![catfish1](https://user-images.githubusercontent.com/123274982/235833853-0b3f2d8d-8f81-4f37-b9a2-cccc42dd5e11.png)
+
 Movements:
 * Idle
 * Run
@@ -98,6 +100,8 @@ Extra:
 ## Wolfsquid
 Wolfsquid is Squidwolfs' long-lost brother who aims to destroy the land that Squidwolf and many other creatures call home. His reason? Jealousy. Squidwolf was born with four legs perfect for running, but Wolfsquid was dealt a worse hand and is barely able to move on land, unlike all of the other creatures in this world who have no problem living on both land and water. From years of having to stay underwater with nothing to do but eat, Wolfsquid has grown massive in size, and, with the help of the animals he recruited along the way, intends to cover the land in water so that everyone else will be forced to swim.
 
+![wolfsquid](https://user-images.githubusercontent.com/123274982/235833933-42ab011e-f226-4047-92a3-d2cfc049facb.png)
+
 Movements:
 * Idle
 * Attack
@@ -110,9 +114,9 @@ Amount of hits they take to defeat:
 * Ten
 
 Can be defeated by:
-* Attacking with claws
+* Attacking a tentacle until Wolfsquid can't move it anymore, and then attacking his opposite tentacle.
 
 The boss battle:
-* It takes place in a rounded battlefield, where Squidwolf will have to run back and forth dodging attacks while also trying to get close enough to Wolfsquid to deal attacks to him. The boss battle is similar to Tropic Woods in Kirby and the Forgotten land
-* Wolfsquid attacks by swiping their tentacles across the ground, which the player has to dodge by jumping or ducking depending on if Wolfsquid swipes across the floor or in the air. He attacks very quickly with both his tentacles in succession, so the player has to quickly decide to jump or not to jump in order to not get hit. 
+* It takes place in a rounded battlefield, where Squidwolf will have to run back and forth dodging attacks (bite, swipe tentacles, slam tentacles) while also trying to get close enough to Wolfsquid to deal attacks to his tentacles. The boss battle is similar to Tropic Woods in Kirby and the Forgotten land
+* Wolfsquid attacks by: swiping their tentacles across the ground, which the player has to dodge by jumping or ducking depending on if Wolfsquid swipes across the floor or in the air; slamming his tentacles onto Squidwolf to crush her, and biting if Squidwolf is in close enough range. He attacks very quickly with both his tentacles in succession, so the player has to quickly decide to jump or not to jump in order to not get hit. 
 * He can also summon minions to attack Squidwolf.
